@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        
+        .mobile-container {
+            max-width: 480px;
+            margin: auto;
+            background-color: white;
+            color: #333;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .cover-image {
+            width: 100%;
+            height: 180px;
+            background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .cover-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .cover-text {
+            color: white;
+            text-align: center;
+            padding: 5px;
+        }
+        
+        .cover-text h1 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+        
+        .cover-text p {
+            font-size: 14px;
+        }
+        
+        .topnav {
+            overflow: hidden;
+            background-color: #333;
+            position: relative;
+        }
+        
+        .topnav #myLinks {
+            display: none;
+        }
+        
+        .topnav a {
+            color: white;
+            padding: 16px 16px;
+            text-decoration: none;
+            font-size: 17px;
+            display: block;
+        }
+        
+        .topnav a.icon {
+            background: black;
+            display: block;
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: fit-content;
+        }
+        
+        .topnav a:hover {
+            background-color: #b4acac;
+            color: black;
+        }
+        
+        .active {
+            background-color: #04AA6D;
+            color: white;
+            text-align: right;
+            padding-right: 20px;
+        }
+        
+        .profile-content {
+            padding: 20px;
+        }
+        
+        .profile-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .profile-pic {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #ddd;
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            color: #777;
+            overflow: hidden;
+        }
+        
+        .profile-info h2 {
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+        
+        .profile-info p {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .info-section {
+            margin-bottom: 20px;
+        }
+        
+        .info-section h3 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #04AA6D;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .info-item {
+            display: flex;
+            margin-bottom: 8px;
+        }
+        
+        .info-label {
+            font-weight: bold;
+            width: 120px;
+            color: #555;
+        }
+        
+        .info-value {
+            flex: 1;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            background-color: #04AA6D;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 12px;
+            margin-left: 5px;
+        }
+        
+        .contact-info {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        
+        .contact-info h3 {
+            color: #04AA6D;
+            margin-bottom: 10px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        
+        .contact-item i {
+            margin-right: 10px;
+            color: #04AA6D;
+            width: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="mobile-container">
+        <!-- Cover Image Section -->
+        <div class="cover-image">
+            <div class="cover-overlay">
+                <div class="cover-text">
+                    <h1>Selam School</h1>
+                    <p>Quality Education for Future Leaders</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation Menu -->
+        <div class="topnav">
+            <a href="index.html" class="active">Home Page </a>
+            <div id="myLinks">
+                <a href="RegistrationForm.html">Register</a>
+                <a href="AboutUs.html">About Us</a>
+                <a href="myProfile.html">My Profile</a>
+            </div>
+            <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                <i class="fa fa-bars"></i>
+            </a>
+        </div>
+        
+        <!-- Profile Content -->
+        <div class="profile-content">
+            <div class="profile-header">
+                <div class="profile-pic">
+                    <i class="fa fa-user"></i>
+                </div>
+                <div class="profile-info">
+                    <h2>Kalid Jibril Hasen</h2>
+                    <p>Software Engineering Student</p>
+                    <p>ID: UGR/188299/16</p>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h3>Academic Information</h3>
+                <div class="info-item">
+                    <div class="info-label">Full Name:</div>
+                    <div class="info-value">Kalid Jibril Hasen</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">ID Number:</div>
+                    <div class="info-value">UGR/188299/16</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Admission Year:</div>
+                    <div class="info-value">2023/2024</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Department:</div>
+                    <div class="info-value">Computing Department (EIT-M)</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Program:</div>
+                    <div class="info-value">Software Engineering (Undergraduate Regular)</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Class Year:</div>
+                    <div class="info-value">3rd Year</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Section:</div>
+                    <div class="info-value">Section 1</div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h3>Current Status</h3>
+                <div class="info-item">
+                    <div class="info-label">Active Semester:</div>
+                    <div class="info-value">2025/2026 1st Semester <span class="status-badge">Active</span></div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h3>Institution Details</h3>
+                <div class="info-item">
+                    <div class="info-label">College:</div>
+                    <div class="info-value">Ethiopian Institute of Technology - Mekelle</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Program:</div>
+                    <div class="info-value">Software Engineering (Undergraduate Regular)</div>
+                </div>
+            </div>
+            
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <div class="contact-item">
+                    <i class="fa fa-envelope"></i>
+                    <div>khaalidjibriil26@gmail.com</div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa fa-phone"></i>
+                    <div>+251934843554</div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa fa-map-marker"></i>
+                    <div>Selam School Campus, Mekelle, Ethiopia</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function myFunction() {
+            var x = document.getElementById("myLinks");
+            if (x.style.display === "block") {
+                x.style.display = "none";
+            } else {
+                x.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html> 

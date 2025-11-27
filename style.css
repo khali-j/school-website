@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.profile-card {
+    width: auto;
+    max-width: 900px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.header {
+    background: linear-gradient(135deg, #2c3e50, #4a6491);
+    color: white;
+    padding: 25px 30px;
+    position: relative;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.header p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.id-badge {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background-color: rgba(44, 62, 80, 0.15);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.content {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.main-info {
+    /* Main content takes 3 parts of the available space */
+    flex: 3;
+    min-width: 300px;
+    padding: 25px;
+}
+
+.sidebar {
+    /* Sidebar takes 2 parts of the available space */
+    flex: 2;
+    min-width: 250px;
+    background-color: #f8f9fa;
+    padding: 25px;
+    border-left: 1px solid #eaeaea;
+}
+
+.info-section {
+    margin-bottom: 25px;
+}
+
+.info-section h2 {
+    font-size: 18px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #eaeaea;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.info-item {
+    margin-bottom: 12px;
+}
+
+.info-label {
+    font-weight: 600;
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.info-value {
+    color: #2c3e50;
+    font-size: 15px;
+}
+
+.highlight {
+    background-color: #e8f4fd;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+}
+
+.navigation {
+    display: flex;
+    background-color: #f1f5f9;
+    border-top: 1px solid #eaeaea;
+/* 
+   Use flex: 1 to distribute navigation items equally across the navigation bar on larger screens.
+*/
+.nav-item {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-weight: 500;
+    color: #555;
+}
+    color: #555;
+}
+
+.nav-item:hover {
+    background-color: #e8f0fe;
+    color: #2c3e50;
+}
+
+.nav-item.active {
+    background-color: #e8f0fe;
+    color: #2c3e50;
+}
+
+/* Responsive styles for tablets and below */
+@media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        border-left: none;
+        border-top: 1px solid #eaeaea;
+    }
+    
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .navigation {
+        flex-wrap: wrap;
+    }
+    
+    .nav-item {
+        flex: 1 0 33.33%;
+        min-width: 120px;
+    }
+}
+
+/* TODO: Add additional breakpoints for mobile (max-width: 480px), large screens (min-width: 1200px), etc. */
